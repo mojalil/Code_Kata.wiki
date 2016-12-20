@@ -2,7 +2,7 @@
 
 Here i'll be posting as class times, materials covered and resources (such as source code). 
 
-# Next Class
+## Next Class
 * Date: Wednesday 28th December
 * Time: 2pm - 3pm
 * Location: 

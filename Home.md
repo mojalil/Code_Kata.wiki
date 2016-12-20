@@ -11,3 +11,6 @@ London E1 1BU
 Tel: 020 7364 4332 
 email: ideastore@towerhamlets.gov.uk
 
+## What you'll need
+Bring along a laptop that can connect to the internet.
+

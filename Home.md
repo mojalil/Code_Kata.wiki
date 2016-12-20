@@ -12,5 +12,7 @@ Tel: 020 7364 4332
 email: ideastore@towerhamlets.gov.uk
 
 ## What you'll need
-Bring along a laptop that can connect to the internet.
+Bring along:
+* Laptop
+* Empty USB pen (8GB +) , this is to run linux. This isnt needed if you have a Mac.
 

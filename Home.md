@@ -3,8 +3,8 @@
 Here i'll be posting as class times, materials covered and resources (such as source code). 
 
 ## Next Class
-* Date: Wednesday 28th December
-* Time: 2pm - 3pm
+* Date: Sunday 8th January
+* Time: 2pm - 3:30pm
 * Location: 
 321 Whitechapel Road 
 London E1 1BU

@@ -18,8 +18,4 @@ Bring along:
 
 ## Class Prep (should take about 5 mins to complete)
 * Register for a github account [click here](https://github.com/)
-* Install Chrome Web browser [click here](https://www.google.com/chrome/)
-* Install latest version of nodeJS. We'll need this to run javascript outside of the browser (will talk about this in class). [click here](https://nodejs.org/en/)
-* Install Atom text editor (we can use any text editor such as notepad however an editor like atom makes it much easier to write code) [click here](https://atom.io/) 
-* For windows install git. Make sure to install git bash in the setup options [Click here](https://git-scm.com/)
 

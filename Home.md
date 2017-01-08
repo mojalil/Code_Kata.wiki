@@ -3,7 +3,7 @@
 Here i'll be posting as class times, materials covered and resources (such as source code). 
 
 ## Next Class
-* Date: Sunday 8th January
+* Date: Sunday 15th January
 * Time: 2pm - 3:30pm
 * Location: 
 321 Whitechapel Road 
@@ -13,8 +13,7 @@ email: ideastore@towerhamlets.gov.uk
 
 ## What you'll need
 Bring along:
-* Laptop
-* Empty USB pen (8GB +) , this is to run linux. This isnt needed if you have a Mac.
+* A laptop (Any laptop that can connect to the internet)
 
 ## Class Prep (should take about 5 mins to complete)
 * Register for a github account [click here](https://github.com/)

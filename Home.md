@@ -17,4 +17,5 @@ Bring along:
 
 ## Class Prep (should take about 5 mins to complete)
 * Register for a github account [click here](https://github.com/)
+* Attempt the additional exercises
 

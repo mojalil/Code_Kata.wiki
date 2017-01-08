@@ -15,7 +15,7 @@ email: ideastore@towerhamlets.gov.uk
 Bring along:
 * A laptop (Any laptop that can connect to the internet)
 
-## Class Prep (should take about 5 mins to complete)
+## Class Prep 
 * Register for a github account [click here](https://github.com/)
 * Attempt the additional exercises
 

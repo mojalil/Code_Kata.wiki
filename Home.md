@@ -16,6 +16,7 @@ Bring along:
 * A laptop (Any laptop that can connect to the internet)
 
 ## Class Prep 
+* Add me on Skype. This will be needed for live and remote sessions.
 * Register for a github account [click here](https://github.com/)
 * Attempt the additional exercises
 

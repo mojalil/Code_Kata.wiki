@@ -1,6 +1,6 @@
 # Welcome to the Code_Kata wiki!
 
-Here i'll be posting as class times, materials covered and resources (such as source code). 
+Here i'll be posting class times, materials covered and resources (such as source code). 
 
 ## Next Class
 * Date: Sunday 15th January

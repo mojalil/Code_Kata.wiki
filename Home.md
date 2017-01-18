@@ -3,8 +3,8 @@
 Here i'll be posting class times, materials covered and resources (such as source code). 
 
 ## Next Class
-* Date: Sunday 15th January
-* Time: 2pm - 3:30pm
+* Date: Saturday 21st January
+* Time: 3pm - 4:30pm
 * Location: 
 321 Whitechapel Road 
 London E1 1BU
@@ -18,5 +18,5 @@ Bring along:
 ## Class Prep 
 * Add me on Skype. This will be needed for live and remote sessions.
 * Register for a github account [click here](https://github.com/)
-* Attempt the additional exercises
+* Register at https://www.codecademy.com/
 

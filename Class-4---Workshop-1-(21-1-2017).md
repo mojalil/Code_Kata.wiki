@@ -14,3 +14,6 @@
 
 # Overview
 * Workshop to go though the content on codeacademy
+
+# Resources
+* [Centering HTML elements](https://www.w3.org/Style/Examples/007/center.en.html)
